@@ -1,0 +1,86 @@
+{
+  "top_montly_models": [
+    {
+      "model": "Ford Puma",
+      "registrations": "3,695"
+    },
+    {
+      "model": "Kia Sportage",
+      "registrations": "3,256"
+    },
+    {
+      "model": "Nissan Qashqai",
+      "registrations": "3,088"
+    },
+    {
+      "model": "Nissan Juke",
+      "registrations": "2,876"
+    },
+    {
+      "model": "Vauxhall Corsa",
+      "registrations": "2,693"
+    },
+    {
+      "model": "MG ZS",
+      "registrations": "2,624"
+    },
+    {
+      "model": "Volkswagen Polo",
+      "registrations": "2,295"
+    },
+    {
+      "model": "Hyundai Kona",
+      "registrations": "2,189"
+    },
+    {
+      "model": "Peugeot 2008",
+      "registrations": "2,096"
+    },
+    {
+      "model": "MINI Cooper",
+      "registrations": "2,079"
+    }
+  ],
+  "top_yearly_models": [
+    {
+      "model": "Ford Puma",
+      "registrations": "21,936"
+    },
+    {
+      "model": "Kia Sportage",
+      "registrations": "19,636"
+    },
+    {
+      "model": "Nissan Qashqai",
+      "registrations": "17,077"
+    },
+    {
+      "model": "Vauxhall Corsa",
+      "registrations": "16,545"
+    },
+    {
+      "model": "Nissan Juke",
+      "registrations": "15,249"
+    },
+    {
+      "model": "Volkswagen Golf",
+      "registrations": "14,198"
+    },
+    {
+      "model": "MG ZS",
+      "registrations": "12,918"
+    },
+    {
+      "model": "Volkswagen Tiguan",
+      "registrations": "12,634"
+    },
+    {
+      "model": "Volvo XC40",
+      "registrations": "12,606"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "12,548"
+    }
+  ]
+}

@@ -9,4 +9,6 @@
 
 ## `smmt_model` (top 10 modelos — `top_10_registrations_by_model.csv` y `top_10_ytd_registrations_by_model.csv`)
 
-- **Sin historial en la web (hueco `2025-04`..`2026-10`):** la página `https://www.smmt.co.uk/vehicle-data/car-registrations/` solo publica las tablas del último mes vigente, sin archivo ni selector histórico. En los ZIP mensuales de SMMT el top 10 de modelos solo se incluye como imagen PNG (no en tabla). Por eso los CSV quedan con el hueco `2025-04`..`2026-10` y retoman en `2026-11`.
+- **Cambio de fuente a notas mensuales (`/post_category/registrations/`):** la página `vehicle-data/car-registrations/` solo muestra el último mes vigente sin historial. Desde diciembre 2024 las notas mensuales de `Car registrations` en `/post_category/registrations/` incluyen las mismas dos tablas HTML (top 10 mensual y top 10 YTD), lo que permitió recuperar todos los meses faltantes (`2025-04`..`2026-11`) sin huecos.
+- **Formato de 4 columnas en `2025-11` y `2025-12`:** en esos dos meses la tabla HTML separa marca y modelo en dos columnas (en algunos casos repitiendo la marca, p. ej. `MG` | `MG HS`, `MINI` | `MINI COOPER`); el extractor los une evitando duplicar el prefijo de marca.
+- **Meses anteriores (`2023-01`..`2025-03`):** se mantienen intactos tal como estaban guardados en `tesla-data`.
