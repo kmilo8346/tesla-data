@@ -1,0 +1,86 @@
+{
+  "top_montly_models": [
+    {
+      "model": "Ford Puma",
+      "registrations": "2,457"
+    },
+    {
+      "model": "Kia Sportage",
+      "registrations": "1,785"
+    },
+    {
+      "model": "Tesla Model Y",
+      "registrations": "1,650"
+    },
+    {
+      "model": "Tesla Model 3",
+      "registrations": "1,593"
+    },
+    {
+      "model": "Volkswagen Tiguan",
+      "registrations": "1,526"
+    },
+    {
+      "model": "Jaecoo 7",
+      "registrations": "1,367"
+    },
+    {
+      "model": "Audi A3",
+      "registrations": "1,290"
+    },
+    {
+      "model": "Vauxhall Corsa",
+      "registrations": "1,290"
+    },
+    {
+      "model": "MINI Cooper",
+      "registrations": "1,251"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "1,138"
+    }
+  ],
+  "top_yearly_models": [
+    {
+      "model": "Ford Puma",
+      "registrations": "33,221"
+    },
+    {
+      "model": "Kia Sportage",
+      "registrations": "29,279"
+    },
+    {
+      "model": "Nissan Qashqai",
+      "registrations": "25,571"
+    },
+    {
+      "model": "Vauxhall Corsa",
+      "registrations": "23,486"
+    },
+    {
+      "model": "Nissan Juke",
+      "registrations": "22,457"
+    },
+    {
+      "model": "Volkswagen Golf",
+      "registrations": "20,016"
+    },
+    {
+      "model": "Volkswagen Tiguan",
+      "registrations": "19,276"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "18,931"
+    },
+    {
+      "model": "Peugeot 2008",
+      "registrations": "18,662"
+    },
+    {
+      "model": "Hyundai Tucson",
+      "registrations": "18,382"
+    }
+  ]
+}

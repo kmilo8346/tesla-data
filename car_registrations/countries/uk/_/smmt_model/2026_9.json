@@ -1,0 +1,86 @@
+{
+  "top_montly_models": [
+    {
+      "model": "JAECOO 7",
+      "registrations": "10,814"
+    },
+    {
+      "model": "TESLA Model 3",
+      "registrations": "9,929"
+    },
+    {
+      "model": "FORD Puma",
+      "registrations": "6,958"
+    },
+    {
+      "model": "KIA Sportage",
+      "registrations": "6,521"
+    },
+    {
+      "model": "TESLA model Y",
+      "registrations": "5,946"
+    },
+    {
+      "model": "NISSAN Qashqai",
+      "registrations": "5,554"
+    },
+    {
+      "model": "VAUXHALL Corsa",
+      "registrations": "5,498"
+    },
+    {
+      "model": "VOLKSWAGEN Golf",
+      "registrations": "5,496"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "5,444"
+    },
+    {
+      "model": "AUDI A3",
+      "registrations": "5,268"
+    }
+  ],
+  "top_yearly_models": [
+    {
+      "model": "FORD puma",
+      "registrations": "42,926"
+    },
+    {
+      "model": "JAECOO 7",
+      "registrations": "39,474"
+    },
+    {
+      "model": "KIA sportage",
+      "registrations": "37,085"
+    },
+    {
+      "model": "NISSAN qashqai",
+      "registrations": "33,082"
+    },
+    {
+      "model": "VAUXHALL corsa",
+      "registrations": "27,390"
+    },
+    {
+      "model": "VOLKSWAGEN golf",
+      "registrations": "26,702"
+    },
+    {
+      "model": "MG hs",
+      "registrations": "26,653"
+    },
+    {
+      "model": "MINI cooper",
+      "registrations": "23,724"
+    },
+    {
+      "model": "Tesla Model 3",
+      "registrations": "23,704"
+    },
+    {
+      "model": "VOLVO XC40",
+      "registrations": "23,655"
+    }
+  ]
+}
