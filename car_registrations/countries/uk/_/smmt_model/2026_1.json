@@ -1,0 +1,86 @@
+{
+  "top_montly_models": [
+    {
+      "model": "KIA Sportage",
+      "registrations": "4,675"
+    },
+    {
+      "model": "JAECOO 7",
+      "registrations": "4,059"
+    },
+    {
+      "model": "Ford Puma",
+      "registrations": "3,715"
+    },
+    {
+      "model": "Nissan Qashqai",
+      "registrations": "2,995"
+    },
+    {
+      "model": "VAUXHALL Corsa",
+      "registrations": "2,902"
+    },
+    {
+      "model": "BYD SEAL U",
+      "registrations": "2,550"
+    },
+    {
+      "model": "NISSAN JUKE",
+      "registrations": "2,517"
+    },
+    {
+      "model": "VOLKSWAGEN Tiguan",
+      "registrations": "2,425"
+    },
+    {
+      "model": "VOLKSWAGEN Golf",
+      "registrations": "2,072"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "2,035"
+    }
+  ],
+  "top_yearly_models": [
+    {
+      "model": "KIA Sportage",
+      "registrations": "4,675"
+    },
+    {
+      "model": "JAECOO 7",
+      "registrations": "4,059"
+    },
+    {
+      "model": "Ford Puma",
+      "registrations": "3,715"
+    },
+    {
+      "model": "Nissan Qashqai",
+      "registrations": "2,995"
+    },
+    {
+      "model": "VAUXHALL Corsa",
+      "registrations": "2,902"
+    },
+    {
+      "model": "BYD SEAL U",
+      "registrations": "2,550"
+    },
+    {
+      "model": "NISSAN JUKE",
+      "registrations": "2,517"
+    },
+    {
+      "model": "VOLKSWAGEN Tiguan",
+      "registrations": "2,425"
+    },
+    {
+      "model": "VOLKSWAGEN Golf",
+      "registrations": "2,072"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "2,035"
+    }
+  ]
+}

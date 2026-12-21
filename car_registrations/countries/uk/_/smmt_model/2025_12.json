@@ -1,0 +1,86 @@
+{
+  "top_montly_models": [
+    {
+      "model": "FORD PUMA",
+      "registrations": "4,680"
+    },
+    {
+      "model": "TESLA MODEL Y",
+      "registrations": "3,737"
+    },
+    {
+      "model": "VOLVO XC40",
+      "registrations": "3,319"
+    },
+    {
+      "model": "MG ZS",
+      "registrations": "3,294"
+    },
+    {
+      "model": "NISSAN QASHQAI",
+      "registrations": "2,887"
+    },
+    {
+      "model": "JAECOO 7",
+      "registrations": "2,863"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "2,803"
+    },
+    {
+      "model": "MINI COOPER",
+      "registrations": "2,581"
+    },
+    {
+      "model": "TESLA MODEL 3",
+      "registrations": "2,549"
+    },
+    {
+      "model": "NISSAN JUKE",
+      "registrations": "2,326"
+    }
+  ],
+  "top_yearly_models": [
+    {
+      "model": "FORD PUMA",
+      "registrations": "55,488"
+    },
+    {
+      "model": "KIA SPORTAGE",
+      "registrations": "47,788"
+    },
+    {
+      "model": "NISSAN QASHQAI",
+      "registrations": "41,141"
+    },
+    {
+      "model": "VAUXHALL CORSA",
+      "registrations": "35,947"
+    },
+    {
+      "model": "NISSAN JUKE",
+      "registrations": "34,773"
+    },
+    {
+      "model": "VOLKSWAGEN GOLF",
+      "registrations": "32,478"
+    },
+    {
+      "model": "VOLVO XC40",
+      "registrations": "30,404"
+    },
+    {
+      "model": "MG HS",
+      "registrations": "30,191"
+    },
+    {
+      "model": "VOLKSWAGEN TIGUAN",
+      "registrations": "29,857"
+    },
+    {
+      "model": "HYUNDAI TUCSON",
+      "registrations": "28,613"
+    }
+  ]
+}
